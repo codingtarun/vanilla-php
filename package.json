@@ -1,0 +1,24 @@
+{
+  "name": "vanilla-php",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/codingtarun/vanilla-php#readme",
+  "bugs": {
+    "url": "https://github.com/codingtarun/vanilla-php/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codingtarun/vanilla-php.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --minify"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
