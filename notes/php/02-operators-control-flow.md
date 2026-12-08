@@ -233,4 +233,4 @@ Practical rules:
 4. Given a mark (0–100), return a grade with `match (true)`, and make out-of-range input throw.
 5. Loop over a 2D array (rows of tasks) with nested `foreach`, and use `continue` and `break 2` to stop at the first "blocked" task.
 
-Then do **JobTrack Milestone 1** (see `../PROJECT.md`).
+Then do **JobTrack Milestone 1** (see `../../PROJECT.md`).

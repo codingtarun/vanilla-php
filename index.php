@@ -1,4 +1,7 @@
 <?php
+
+require_once(__DIR__ . '/src/bootstrap/database.php');
+
 /*
  * ==========================================================================
  * PHP CONCEPT: how a .php page runs

@@ -4,7 +4,7 @@ We learn core PHP by building one small app step by step, with no framework and 
 It's the plain-PHP twin of your Laravel capstone (`Company` + `Application`). When you reach Laravel in Week 5 you'll know exactly what the framework is doing for you.
 
 ## How we work
-1. **Claude explains** the new concept and writes a complete note in `notes/`.
+1. **Claude explains** the new concept and writes a complete note in `notes/<subject>/`.
 2. **You read the note** and build the milestone yourself.
 3. **Claude reviews** your code with line references. You fix it. Then tick the milestone below.
 
@@ -15,7 +15,7 @@ Track the jobs you've applied to: company, role, status (Applied → Interview �
 
 | # | Milestone | New concepts (note) | Done |
 |---|---|---|---|
-| 1 | **CLI report:** hard-coded applications printed as a table plus stats | Data types, variables, built-ins ([01](notes/01-data-types-variables-builtins.md)) · Operators and control flow ([02](notes/02-operators-control-flow.md)) | [ ] |
+| 1 | **CLI report:** hard-coded applications printed as a table plus stats | Data types, variables, built-ins ([01](notes/php/01-data-types-variables-builtins.md)) · Operators and control flow ([02](notes/php/02-operators-control-flow.md)) | [ ] |
 | 2 | **Functions refactor:** split the script into small typed functions with `strict_types` | Functions and the PHP 8 type system (03) | [ ] |
 | 3 | **Save to a file:** load/save applications as JSON; CLI commands `add`, `list`, `status` | File I/O, JSON, `$argv`, errors vs exceptions (04) | [ ] |
 | 4 | **Move to the browser:** a list page and an add form using the built-in server | HTTP, forms, superglobals, escaping output, validation, Post/Redirect/Get (05) | [ ] |

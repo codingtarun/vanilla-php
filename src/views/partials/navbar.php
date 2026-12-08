@@ -140,7 +140,7 @@
                      * - It only protects HTML. A "javascript:..." URL in href needs extra
                      *   validation; SQL needs prepared statements.
                      * - Since PHP 8.1 the defaults escape both quote types. Passing null is deprecated.
-                     *   (notes/htmlspecialchars-xss.md)
+                     *   (notes/php/htmlspecialchars-xss.md)
                      */
                     ?>
                         <li>
